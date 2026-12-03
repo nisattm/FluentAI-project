@@ -81,8 +81,8 @@ Browser → Client Components → API Routes → Vertex AI → Zod Validation �
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/adaptive-duo.git
-cd adaptive-duo
+git clone https://github.com/nisattm/FluentAI-project.git
+cd FluentAI-project
 ```
 
 ### 2. Install Dependencies
@@ -127,7 +127,7 @@ npm start
 ## 📁 Project Structure
 
 ```
-adaptive-duo/
+FluentAI-project/
 ├── src/
 │   ├── app/                    # Next.js App Router pages
 │   │   ├── api/                # API routes
